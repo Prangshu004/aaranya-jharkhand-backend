@@ -1,0 +1,8 @@
+.env
+node_modules
+setup.js
+test-new-api.js
+debug.js
+debug-auth.js
+debug-routes.js
+.vscode
