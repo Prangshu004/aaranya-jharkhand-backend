@@ -78,10 +78,10 @@ FACEBOOK_APP_SECRET=your-facebook-app-secret-here
 MONGODB_URI=your-mongodb-connection-string
 
 # Or use separate credentials (more secure)
-MONGODB_USERNAME=prangshudas
-MONGODB_PASSWORD=aaranaya-jharkhand-superadmin
-MONGODB_CLUSTER=aaranya-jharkhand.hbxzosf.mongodb.net
-MONGODB_DATABASE=aaranya-jharkhand
+MONGODB_USERNAME=
+MONGODB_PASSWORD=
+MONGODB_CLUSTER=
+MONGODB_DATABASE=
 ```
 
 ### 3. Database Setup
